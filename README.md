@@ -62,3 +62,10 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmZmZmIiBkPSJNMCAwaDExLjM3N3YxMS4zNzJIMFptMTIuNjIzIDBIMjR2MTEuMzcySDEyLjYyM1pNMCAxMi42MjNoMTEuMzc3VjI0SDBabTEyLjYyMyAwSDI0VjI0SDEyLjYyMyIvPjwvc3ZnPg%3D%3D)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+
+## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=dzenziur&layout=compact&langs_count=8&theme=dark">
+  <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dzenziur&layout=compact&langs_count=8">
+</picture>
