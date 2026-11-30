@@ -1,6 +1,6 @@
 ### <img src="assets/h-about.svg" height="40" alt="Hi there">
 
-I'm a software engineer who loves automation and is moving deeper into data engineering, cloud computing, DevOps and AI.
+Data engineer with a background in software engineering and automation.
 
 ### <img src="assets/h-build.svg" height="40" alt="What I build with">
 
