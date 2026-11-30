@@ -1,4 +1,4 @@
-### <img src="assets/h-about.svg" height="40" alt="Hi there">
+### <img src="assets/h-about.svg" height="40" alt="Hello there">
 
 Data engineer with a background in software engineering and automation.
 
