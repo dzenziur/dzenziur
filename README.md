@@ -9,3 +9,5 @@ Data engineer with a background in software engineering and automation.
 ### <img src="assets/h-calendar.svg" height="40" alt="My GitHub year">
 
 [![My GitHub year](https://dzenziur.github.io/contribution-towers-profile/readme.svg)](https://dzenziur.github.io/contribution-towers-profile/index.html)
+
+[Open the interactive version](https://dzenziur.github.io/contribution-towers-profile/index.html) · [Make your own](https://github.com/dzenziur/contribution-towers)
