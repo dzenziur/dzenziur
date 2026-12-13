@@ -5,3 +5,5 @@ Data engineer with a background in software engineering and automation.
 ### <img src="assets/h-build.svg" height="40" alt="What I build with">
 
 <img src="assets/toolbox.svg" alt="Toolbox: Python, SQL, Java, Bash, TypeScript, Microsoft Fabric, Databricks, Spark, Airflow, Data Factory, dbt, Kafka, RabbitMQ, SQL Server, PostgreSQL, DuckDB, Power BI, Grafana, Azure, Docker, Terraform, Git, GitHub Actions, PyTest, Blue Prism, n8n, Selenium, JUnit, Linux, Windows, Raspberry Pi" width="100%">
+
+[![My GitHub year](https://dzenziur.github.io/contribution-towers-test/readme.svg)](https://dzenziur.github.io/contribution-towers-test/index.html)
